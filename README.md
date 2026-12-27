@@ -11,20 +11,27 @@ Merhaba, ben Atilla. Pamukkale Üniversitesi'nde Yönetim Bilişim Sistemleri ok
 <a href="https://github.com/atillakurhan/kontra"><img src="gorseller/kontra.webp" alt="Kontra: gardını ve yumruklarını kamerayla ölçen boks antrenörü" width="49%"></a>
 </p>
 
+<p>
+<a href="https://github.com/atillakurhan/bakiyem"><img src="gorseller/bakiyem.webp" alt="Bakiyem: küçük esnaf için alacak, verecek ve kasa takibi" width="49%"></a>
+<a href="https://github.com/atillakurhan/water-management"><img src="gorseller/adsa.webp" alt="DESKİ × ADSA: Denizli için akıllı su yönetimi portalı" width="49%"></a>
+</p>
+
 **UstaNet** · [Kod](https://github.com/atillakurhan/ustanet) · [Dene](https://atillakurhan.com/ustanet)<br>
 Müşteri ustayı çağırıyor, usta randevusunu, bütçesini ve notlarını aynı yerden yürütüyor. Flutter ve Firebase.
 
 **Kontra** · [Kod](https://github.com/atillakurhan/kontra) · [Dene](https://gard-kontrol.netlify.app)<br>
 Kameradan 33 vücut noktasını takip edip raunt sonunda puan veriyor. Görüntü cihazdan çıkmıyor. JavaScript, MediaPipe ve Flutter.
 
+**Bakiyem** · [Kod](https://github.com/atillakurhan/bakiyem) · [Dene](https://bakiyem.lovable.app)<br>
+Esnafın veresiye defteri: cari hesaplar, vade takibi ve toplu tahsilat. React, TypeScript ve Supabase.
+
+**DESKİ × ADSA** · [Kod](https://github.com/atillakurhan/water-management) · [Dene](https://dijitaldestekhatti-ab9f.vercel.app)<br>
+Örnek verilerle çalışan su yönetimi portalı: harita, tasarruf hesabı ve kuraklık simülasyonu. React, Recharts ve Leaflet.
+
 ## Diğer çalışmalarım
 
 <p>
 <a href="https://atillakurhan.com/proje/DAMLA"><img src="gorseller/damla.webp" alt="DAMLA: küçük çiftçiye tarlasına göre ürün ve sulama önerisi" width="49%"></a>
-<a href="https://atillakurhan.com/proje/ADSA"><img src="gorseller/adsa.webp" alt="DESKİ × ADSA: Denizli için akıllı su yönetimi portalı" width="49%"></a>
-</p>
-<p>
-<a href="https://atillakurhan.com/proje/BAKIYEM"><img src="gorseller/bakiyem.webp" alt="Bakiyem: küçük esnaf için alacak, verecek ve kasa takibi" width="49%"></a>
 <a href="https://atillakurhan.com/proje/SENTRY-RISK"><img src="gorseller/risk.webp" alt="Anadolu Risk AI: sanayi tesisleri için risk analizi ve poliçe süreci" width="49%"></a>
 </p>
 
